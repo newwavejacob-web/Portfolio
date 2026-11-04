@@ -1,7 +1,6 @@
 ---
-# Written from the local README (2026-10-23). The cover is a plain title
-# card until there are device screenshots. Add them as the gallery (the
-# placeholders below are commented out) and the demo video when it exists.
+# Written from the local README (2026-10-23). The gallery is device
+# screenshots (added 2026-11-04). Add the demo video when it exists.
 title: LockIN
 slug: lockin
 tagline: Study-to-unlock iOS app built on Screen Time
@@ -15,13 +14,40 @@ links:
 cover:
   src: ../../assets/projects/lockin/cover.png
   alt: LockIN title card
-# gallery:
-#   - src: ../../assets/projects/lockin/shield.png
-#     alt: The branded LockIN shield covering a blocked app
-#     caption: A blocked app shows LockIN's own shield. Its button hands the app off to LockIN through a notification.
-#   - src: ../../assets/projects/lockin/drill.png
-#     alt: The rolling GRE drill with the banked-minutes header
-#     caption: The rolling drill. Each correct answer banks seconds right away, weighted toward your weakest topics.
+gallery:
+  - src: ../../assets/projects/lockin/home.png
+    alt: LockIN's Study tab showing 0s banked, earned today 0s of a 1h cap, and a Start drill button
+    caption: The Study tab. Banked time and progress toward the daily cap.
+  - src: ../../assets/projects/lockin/drill-question.png
+    alt: A GRE geometry question about the perimeter of a pizza slice with five answer choices
+    caption: A drill question, weighted toward your weakest topics.
+  - src: ../../assets/projects/lockin/drill-explanation.png
+    alt: A multi-select GRE statistics question marked incorrect, with a worked explanation of the median
+    caption: Every answer comes with an explanation.
+  - src: ../../assets/projects/lockin/block-setup.png
+    alt: The Block tab asking for Screen Time access, with a Get started button
+    caption: Blocking starts by asking for Screen Time access.
+  - src: ../../assets/projects/lockin/blocking-setup.png
+    alt: Blocking setup sheet showing Screen Time not authorized, an app picker, and a Lock apps now button
+    caption: The blocking setup sheet.
+  - src: ../../assets/projects/lockin/screen-time-prompt.png
+    alt: iOS system alert asking to allow LockIN to access Screen Time
+    caption: The iOS Screen Time permission prompt.
+  - src: ../../assets/projects/lockin/screen-time-allow.png
+    alt: iOS Allow Access to Screen Time sheet with an Allow with Face ID button
+    caption: iOS confirms the grant with Face ID.
+  - src: ../../assets/projects/lockin/choose-apps.png
+    alt: The iOS Family Controls picker listing app categories like Social, Games, and Entertainment
+    caption: Picking apps and categories to block.
+  - src: ../../assets/projects/lockin/blocked-apps.png
+    alt: The Block tab showing 2 apps locked, 3m 45s banked, and Unlock buttons for TV and Imprint
+    caption: Locked apps, each with its own Unlock.
+  - src: ../../assets/projects/lockin/shield.png
+    alt: LockIN's branded shield over a blocked app, reading Locked by LockIN with a Close & go study button
+    caption: A blocked app shows LockIN's own shield.
+  - src: ../../assets/projects/lockin/redeem.png
+    alt: The redeem screen for Imprint with 6m 30s banked and 1, 2, 5, and 10 minute unlock buttons
+    caption: Spending banked minutes on one app. It relocks after that much use.
 # video:
 #   embed: https://www.youtube-nocookie.com/embed/<id>
 #   title: Shield → drill → spend → automatic relock on a real device

@@ -26,6 +26,9 @@ const links = [
 // Gallery images are capped at the content column width (720px), 2x for retina.
 const widths = [360, 720, 1440];
 const sizes = "(min-width: 760px) 720px, calc(100vw - 32px)";
+// Portrait shots (phone screenshots) sit three across, two on narrow screens.
+const portraitWidths = [240, 480, 720];
+const portraitSizes = "(min-width: 760px) 224px, (min-width: 700px) 30vw, calc(50vw - 28px)";
 ---
 
 <Base title={`${p.title} · ${name}`} description={`${p.title}: ${p.tagline}`} type="article">
@@ -89,8 +92,13 @@ const sizes = "(min-width: 760px) 720px, calc(100vw - 32px)";
       {p.gallery.length > 0 && (
         <div class="gallery">
           {p.gallery.map((g) => (
-            <figure>
-              <Image src={g.src} alt={g.alt} widths={widths} sizes={sizes} />
+            <figure class:list={{ portrait: g.src.height > g.src.width }}>
+              <Image
+                src={g.src}
+                alt={g.alt}
+                widths={g.src.height > g.src.width ? portraitWidths : widths}
+                sizes={g.src.height > g.src.width ? portraitSizes : sizes}
+              />
               {g.caption && <figcaption>{g.caption}</figcaption>}
             </figure>
           ))}
