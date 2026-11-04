@@ -1,8 +1,7 @@
 ---
 # Written from the team repo's git history (2026-10-23). Teammates are listed
 # by their git author names. Confirm they're OK being named and check the
-# spelling before publishing. seal-bound.com didn't respond on 2026-10-23, so
-# it isn't linked.
+# spelling before publishing.
 title: Sealbound
 slug: sealbound
 tagline: 2D narrative RPG in Godot, made with a small team
@@ -18,6 +17,7 @@ status: in-progress
 links:
   source: https://github.com/AlisaK13003/sealbound
   extra:
+    - { label: Website, url: https://seal-bound.com }
     - { label: Website source, url: https://github.com/newwavejacob-web/SealBound-Site }
 cover:
   src: ../../assets/projects/sealbound/cover.png
@@ -34,7 +34,7 @@ gallery:
     caption: The overworld map that the area teleports connect.
 next:
   - A browser build on itch.io so anyone can play it in one click.
-  - Bring seal-bound.com back up and link the playable build from it.
+  - Link the playable build from seal-bound.com.
 draft: false
 ---
 

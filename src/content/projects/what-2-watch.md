@@ -1,7 +1,5 @@
 ---
 # Written from the repo, README, and AUDIT_FINDINGS.md (2026-10-23).
-# what2watch.win didn't respond on 2026-10-23, so there's no live link yet.
-# Add `live:` once the site is back.
 title: What 2 Watch
 slug: what-2-watch
 tagline: Movie, TV, and anime recommendations by mood instead of genre
@@ -11,6 +9,7 @@ dates:
   start: 2025-06
 status: in-progress
 links:
+  live: https://what2watch.win
   source: https://github.com/newwavejacob-web/What-2-Watch
 cover:
   src: ../../assets/projects/what-2-watch/cover.png
@@ -20,7 +19,7 @@ gallery:
     alt: Results grid for the thriller query, each card showing a vibe-match percentage and quality rating
     caption: Results for "Give me high octane thriller movies", ranked by vibe match.
 next:
-  - Bring what2watch.win back up and add uptime monitoring.
+  - Add uptime monitoring for what2watch.win.
   - Server-render the catalog so search engines see more than an empty React shell.
   - Learn from watch history and "not what I meant" feedback instead of only excluding seen titles.
   - Move from the in-memory vector scan to an approximate nearest-neighbor index once the catalog grows past a few thousand titles.
