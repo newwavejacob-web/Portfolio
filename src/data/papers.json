@@ -1,0 +1,16 @@
+[
+  {
+    "title": "Unsupervised Anomaly Detection in Pediatric Chest X-Rays",
+    "course": "CAP 5415 · Computer Vision",
+    "meta": "Course project · Solo author",
+    "summary": "Investigates normal-only pneumonia detection on a patient-disjoint pediatric chest X-ray split, showing that frozen ResNet-18 feature reconstruction and lung-masked PatchCore overcome pixel-autoencoder failure to reach 0.890 test AUROC.",
+    "pdf": "/ms-papers/5561071-JacobRoberts-CourseProject.pdf"
+  },
+  {
+    "title": "Pediatric Pneumonia Classification",
+    "course": "CAP 5610 · Machine Learning",
+    "meta": "Course report · Team of 4",
+    "summary": "Benchmarks frozen Stable Diffusion VAE features and open vision-language models (Qwen3-VL and MedGemma 4B) against pretrained CNN ensembles on 5,824 de-duplicated pediatric chest X-rays, finding discriminative CNNs remain more accurate (96.15% balanced accuracy) and far faster.",
+    "pdf": "/ms-papers/Assignment3_Final_Report%20(1).pdf"
+  }
+]

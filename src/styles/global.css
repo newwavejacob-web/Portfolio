@@ -281,6 +281,16 @@ section {
 .links a:hover {
   text-decoration: underline;
 }
+.paper-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));
+}
+.card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
 
 /* Contact */
 .contact ul {

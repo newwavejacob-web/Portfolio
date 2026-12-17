@@ -1,0 +1,33 @@
+---
+export interface Paper {
+  title: string;
+  course: string;
+  meta: string;
+  summary: string;
+  pdf: string;
+}
+
+interface Props {
+  paper: Paper;
+}
+
+const { paper } = Astro.props;
+---
+
+<article class="card">
+  <header>
+    <div class="badges">
+      <span class="badge">{paper.course}</span>
+    </div>
+    <h3>{paper.title}</h3>
+    <p class="tagline">{paper.meta}</p>
+  </header>
+
+  <p class="summary">{paper.summary}</p>
+
+  <div class="card-actions">
+    <a class="button" href={paper.pdf} target="_blank" rel="noopener noreferrer">
+      Read paper (PDF) <span aria-hidden="true">↗</span>
+    </a>
+  </div>
+</article>
